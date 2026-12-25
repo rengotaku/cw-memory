@@ -217,7 +217,7 @@ itself has kept running the whole time.
 
 5. **検索コマンドを PATH に置く**
    ```bash
-   ln -s <リポジトリのパス>/bin/cw-memory ~/.local/bin/cw-memory
+   make -C <リポジトリのパス> install-bin   # ~/.local/bin/cw-memory と、cw への登録（~/.local/share/cw/addons/memory.json）
    cw-memory "きのう 設計"          # 語と時間表現で検索
    cw-memory "上限" --type=topic-removed
    ```
