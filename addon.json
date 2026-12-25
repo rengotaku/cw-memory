@@ -1,0 +1,6 @@
+{
+  "name": "memory",
+  "description": "過去の会話を原文で検索する（取り込みは常駐）",
+  "repo": "rengotaku/cw-memory",
+  "bins": ["cw-memory"]
+}
